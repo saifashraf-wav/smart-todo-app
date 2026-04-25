@@ -1,0 +1,44 @@
+name: onboardingpage
+description: "Smart To-Do — A Flutter graduation project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI / icons / fonts
+  cupertino_icons: ^1.0.6
+  smooth_page_indicator: ^1.2.0+3
+  google_fonts: ^6.2.1+1
+
+
+  # Local persistence
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.3
+
+  # State management
+  provider: ^6.1.2
+
+  # Utilities
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - imgs/WhatsApp Image 2024-08-20 at 15.07.47.jpeg
+    - imgs/profile.png
+    - "imgs/WhatsApp Image 2024-08-20 at 22.15.23.jpeg"
+    - imgs/WhatsApp Image 2024-08-21 at 14.00.09.jpeg
+    - imgs/WhatsApp Image 2024-08-21 at 19.07.32.jpeg
